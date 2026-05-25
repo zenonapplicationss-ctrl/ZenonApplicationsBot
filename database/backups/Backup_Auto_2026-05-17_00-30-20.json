@@ -1,0 +1,1311 @@
+{
+    "guild": {
+        "id": 1502758387925123202,
+        "nome": "57m' Vazamentos #New",
+        "icon_url": "https://cdn.discordapp.com/icons/1502758387925123202/edeef2820e49e84a02fc60d097bf18d8.png?size=1024",
+        "banner_url": null
+    },
+    "roles": [
+        {
+            "id": 1502758387925123202,
+            "name": "@everyone",
+            "color": 0,
+            "position": 0
+        },
+        {
+            "id": 1505000642572324927,
+            "name": "Loritta",
+            "color": 0,
+            "position": 1
+        },
+        {
+            "id": 1504951851030806729,
+            "name": "╺╸#Boy",
+            "color": 0,
+            "position": 1
+        },
+        {
+            "id": 1504951801269457037,
+            "name": "╺╸#Girl",
+            "color": 0,
+            "position": 1
+        },
+        {
+            "id": 1504951751365754900,
+            "name": "╺╸# Vazamentos",
+            "color": 0,
+            "position": 1
+        },
+        {
+            "id": 1504951634701189230,
+            "name": "╺╸-18",
+            "color": 0,
+            "position": 1
+        },
+        {
+            "id": 1504951588366843975,
+            "name": "╺╸+18",
+            "color": 0,
+            "position": 1
+        },
+        {
+            "id": 1504850814844272713,
+            "name": "57m",
+            "color": 0,
+            "position": 1
+        },
+        {
+            "id": 1502766686644862986,
+            "name": "╺╸#Membro",
+            "color": 0,
+            "position": 1
+        },
+        {
+            "id": 1502774606581203056,
+            "name": "╺╸╺╸╺╸╺╸╺╸NORMAL╺╸╺╸╺╸╺╸╺╸",
+            "color": 0,
+            "position": 2
+        },
+        {
+            "id": 1502769851817656360,
+            "name": "╺╸#Designer",
+            "color": 0,
+            "position": 3
+        },
+        {
+            "id": 1502773310340206662,
+            "name": "╺╸#Designer Elite",
+            "color": 0,
+            "position": 4
+        },
+        {
+            "id": 1502773351381205064,
+            "name": "╺╸#Designer Master",
+            "color": 0,
+            "position": 5
+        },
+        {
+            "id": 1502774344604979341,
+            "name": "╺╸╺╸╺╸╺╸╺╸DESIGNER╺╸╺╸╺╸╺╸╺╸",
+            "color": 0,
+            "position": 6
+        },
+        {
+            "id": 1502769928904900668,
+            "name": "╺╸#Cloner",
+            "color": 0,
+            "position": 7
+        },
+        {
+            "id": 1502773124611969275,
+            "name": "╺╸#Cloner Elite",
+            "color": 0,
+            "position": 8
+        },
+        {
+            "id": 1502773231848001606,
+            "name": "╺╸#Cloner Master",
+            "color": 0,
+            "position": 9
+        },
+        {
+            "id": 1502774006992998420,
+            "name": "╺╸╺╸╺╸╺╸╺╸CLONER╺╸╺╸╺╸╺╸╺╸",
+            "color": 0,
+            "position": 10
+        },
+        {
+            "id": 1502770027961520379,
+            "name": "╺╸#Poster",
+            "color": 0,
+            "position": 11
+        },
+        {
+            "id": 1502770107531923506,
+            "name": "╺╸#Poster Elite",
+            "color": 0,
+            "position": 12
+        },
+        {
+            "id": 1502773033939501298,
+            "name": "╺╸#Poster Master",
+            "color": 0,
+            "position": 13
+        },
+        {
+            "id": 1502774133572898866,
+            "name": "╺╸╺╸╺╸╺╸╺╸POSTER╺╸╺╸╺╸╺╸╺╸",
+            "color": 0,
+            "position": 14
+        },
+        {
+            "id": 1502772265337749565,
+            "name": "╺╸#Suporte",
+            "color": 0,
+            "position": 15
+        },
+        {
+            "id": 1502774067663474869,
+            "name": "╺╸#Moderador",
+            "color": 0,
+            "position": 16
+        },
+        {
+            "id": 1503554590006706296,
+            "name": "╺╸#Adminstrador",
+            "color": 0,
+            "position": 17
+        },
+        {
+            "id": 1502774967539073095,
+            "name": "╺╸╺╸╺╸╺╸╺╸MODERAÇÃO╺╸╺╸╺╸╺",
+            "color": 0,
+            "position": 18
+        },
+        {
+            "id": 1503553437827338411,
+            "name": "╺╸#.EQP 7T",
+            "color": 0,
+            "position": 19
+        },
+        {
+            "id": 1503554869871509725,
+            "name": "╺╸╺╸╺╸╺╸╺╸EXCLUSIVO ╺╸╺╸╺╸╺╸╺╸",
+            "color": 0,
+            "position": 20
+        },
+        {
+            "id": 1502763013038407835,
+            "name": "ClOnIR",
+            "color": 0,
+            "position": 21
+        },
+        {
+            "id": 1503550284784341135,
+            "name": "ZenonProMax'",
+            "color": 0,
+            "position": 22
+        },
+        {
+            "id": 1503552886091550781,
+            "name": "╺╸╺╸╺╸╺╸╺╸BOTS OFICIAIS╺╸╺╸╺╸╺╸╺╸",
+            "color": 0,
+            "position": 23
+        },
+        {
+            "id": 1503553851607875636,
+            "name": "╺╸#SubFundador",
+            "color": 0,
+            "position": 24
+        },
+        {
+            "id": 1502761444528095272,
+            "name": "╺╸ #Fundador",
+            "color": 0,
+            "position": 25
+        }
+    ],
+    "categories": [
+        {
+            "id": 1502758622118281317,
+            "name": "☰╺╸Calls",
+            "position": 0,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758627440857138,
+            "name": "☰╺╸57M",
+            "position": 1,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758630267682918,
+            "name": "☰╺╸Suporte",
+            "position": 2,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758642821369896,
+            "name": "☰╺╸Comunidade",
+            "position": 3,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758635325886716,
+            "name": "☰╺╸Formulários",
+            "position": 4,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758637784010812,
+            "name": "☰╺╸Reports/exposeds",
+            "position": 5,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758640241873049,
+            "name": "☰╺╸Booster",
+            "position": 6,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758650211729549,
+            "name": "☰╺╸Ferramentas",
+            "position": 7,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758655248961617,
+            "name": "☰╺╸Drops",
+            "position": 8,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758660735242370,
+            "name": "☰╺╸Desing",
+            "position": 10,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758668226138334,
+            "name": "☰╺╸Clonagem",
+            "position": 11,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758670713229312,
+            "name": "☰╺╸Área Cloner",
+            "position": 12,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758672873423061,
+            "name": "☰╺╸Área Poster",
+            "position": 13,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758685670248569,
+            "name": "☰╺╸Parcerias",
+            "position": 14,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758646252310588,
+            "name": "☰╺╸Divulgações",
+            "position": 15,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758675729743882,
+            "name": "☰╺╸Área Designer",
+            "position": 16,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758678237806622,
+            "name": "☰╺╸Área Staff",
+            "position": 17,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578445743919205,
+            "name": "Logs",
+            "position": 18,
+            "overwrites": {}
+        }
+    ],
+    "channels": [
+        {
+            "id": 1503578468846141450,
+            "name": "logs-de-castigos",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 87,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502758963651936467,
+            "name": "💬╺╸chat-poster",
+            "type": "text",
+            "category_id": 1502758672873423061,
+            "position": 58,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578459883049090,
+            "name": "feedback",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 81,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502758845410447391,
+            "name": "📁╺╸hacks",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 36,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578487032778843,
+            "name": "logs-de-permissoes-adicionadas",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 96,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502758864708305017,
+            "name": "💬╺╸chat-booster",
+            "type": "text",
+            "category_id": null,
+            "position": 39,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578457962053832,
+            "name": "logs-de-pedidos",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 80,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502758854201577613,
+            "name": "📁╺╸contas",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 28,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578482721030166,
+            "name": "logs-de-canais-excluidos",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 94,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1503551668858654813,
+            "name": "📣╺╸announcements",
+            "type": "text",
+            "category_id": 1502758627440857138,
+            "position": 4,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578488546922607,
+            "name": "logs-de-permissoes-removidas",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 97,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1503578446675312752,
+            "name": "evento-de-compras",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 73,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1503552191959400569,
+            "name": "💬╺╸chat-geral",
+            "type": "text",
+            "category_id": 1502758642821369896,
+            "position": 9,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758889135935508,
+            "name": "🖼️╺╸projetos",
+            "type": "text",
+            "category_id": 1502758660735242370,
+            "position": 46,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578474030436472,
+            "name": "logs-de-cargos-removidos",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 89,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502758989321076847,
+            "name": "💬╺╸chat-staff",
+            "type": "text",
+            "category_id": 1502758678237806622,
+            "position": 71,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758983847383150,
+            "name": "📢╺╸anúncios",
+            "type": "text",
+            "category_id": 1502758675729743882,
+            "position": 69,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578475628462100,
+            "name": "logs-de-cargos-criados",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 90,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1503586762889363496,
+            "name": "📂╺╸cursos",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 29,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758778217562232,
+            "name": "📸╺╸midias",
+            "type": "text",
+            "category_id": 1502758642821369896,
+            "position": 10,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578481282252850,
+            "name": "logs-de-canais-criados",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 93,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502758948703436922,
+            "name": "🧰╺╸pedir-models",
+            "type": "text",
+            "category_id": 1502758668226138334,
+            "position": 54,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758784186188078,
+            "name": "🌐╺╸seus-servidores",
+            "type": "text",
+            "category_id": 1502758646252310588,
+            "position": 64,
+            "overwrites": {}
+        },
+        {
+            "id": 1502776551433834606,
+            "name": "💬╺╸chat-designer",
+            "type": "text",
+            "category_id": 1502758675729743882,
+            "position": 67,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758829379555478,
+            "name": "📁╺╸otimizações",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 38,
+            "overwrites": {}
+        },
+        {
+            "id": 1503554343432093767,
+            "name": "么・EQP-7",
+            "type": "voice",
+            "category_id": 1502758622118281317,
+            "position": 2,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1049600
+                },
+                "1503553851607875636": {
+                    "allow": 1049600,
+                    "deny": 0
+                },
+                "1503553437827338411": {
+                    "allow": 1049600,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1502758850657259521,
+            "name": "📂╺╸apps",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 35,
+            "overwrites": {}
+        },
+        {
+            "id": 1503586523520565268,
+            "name": "📂╺╸links",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 31,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578461237805056,
+            "name": "logs-de-tickets",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 82,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1503578451364282439,
+            "name": "logs-de-entradas",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 76,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1503578452790345748,
+            "name": "logs-de-saidas",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 77,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502758745460183221,
+            "name": "👨‍💻╺╸staff",
+            "type": "text",
+            "category_id": 1502758635325886716,
+            "position": 12,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758895469330562,
+            "name": "🌴╺╸elementos",
+            "type": "text",
+            "category_id": 1502758660735242370,
+            "position": 48,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758696600469654,
+            "name": "乂・Ref57M",
+            "type": "voice",
+            "category_id": 1502758622118281317,
+            "position": 1,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758790431244398,
+            "name": "🛠️╺╸seus-projetos",
+            "type": "text",
+            "category_id": 1502758646252310588,
+            "position": 66,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758804591476757,
+            "name": "🛸╺╸hyp3squad",
+            "type": "text",
+            "category_id": 1502758650211729549,
+            "position": 21,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758766767116448,
+            "name": "🚀╺╸impulsos",
+            "type": "text",
+            "category_id": 1502758640241873049,
+            "position": 18,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758848014848000,
+            "name": "📁╺╸xits",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 37,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758980647129370,
+            "name": "🎨╺╸seus-designers",
+            "type": "text",
+            "category_id": 1502758675729743882,
+            "position": 68,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758986699640974,
+            "name": "🛡️╺╸upamentos",
+            "type": "text",
+            "category_id": 1502758675729743882,
+            "position": 70,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578471920566464,
+            "name": "logs-de-cargos-adicionados",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 88,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502758958320844920,
+            "name": "📢╺╸anúncios",
+            "type": "text",
+            "category_id": 1502758670713229312,
+            "position": 56,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758755891155034,
+            "name": "🤡╺╸mural-da-vergonha",
+            "type": "text",
+            "category_id": 1502758637784010812,
+            "position": 15,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758909088108704,
+            "name": "🎬╺╸cursos",
+            "type": "text",
+            "category_id": 1502758660735242370,
+            "position": 52,
+            "overwrites": {}
+        },
+        {
+            "id": 1502759042961899540,
+            "name": "📜╺╸txt",
+            "type": "text",
+            "category_id": 1502758685670248569,
+            "position": 63,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578484386300058,
+            "name": "logs-de-canais-editados",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 95,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1503579892640518296,
+            "name": "📁╺╸checkers",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 33,
+            "overwrites": {}
+        },
+        {
+            "id": 1502759040332337162,
+            "name": "💼╺╸seja-parceiro",
+            "type": "text",
+            "category_id": 1502758685670248569,
+            "position": 62,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758900611420241,
+            "name": "🌆╺╸backgrounds",
+            "type": "text",
+            "category_id": 1502758660735242370,
+            "position": 49,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578467688775760,
+            "name": "logs-de-expulsoes",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 86,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1503578480002990281,
+            "name": "logs-de-cargos-editados",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 92,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1503586420625768569,
+            "name": "📂╺╸bots",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 24,
+            "overwrites": {}
+        },
+        {
+            "id": 1502759001996398742,
+            "name": "🛡️╺╸upamentos",
+            "type": "text",
+            "category_id": null,
+            "position": 3,
+            "overwrites": {}
+        },
+        {
+            "id": 1503586602163765389,
+            "name": "📂╺╸tutoriais",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 30,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758758755995708,
+            "name": "🤣╺╸exposeds",
+            "type": "text",
+            "category_id": 1502758637784010812,
+            "position": 16,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578477444464803,
+            "name": "logs-de-cargos-excluidos",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 91,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502758891849781268,
+            "name": "🎨╺╸editáveis",
+            "type": "text",
+            "category_id": 1502758660735242370,
+            "position": 47,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758763688497263,
+            "name": "🚀╺╸vantagens-booster",
+            "type": "text",
+            "category_id": 1502758640241873049,
+            "position": 17,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758842834878664,
+            "name": "📁╺╸extensões",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 32,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578462873718784,
+            "name": "logs-de-comandos",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 83,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502758826623893635,
+            "name": "📁╺╸sites",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 27,
+            "overwrites": {}
+        },
+        {
+            "id": 1504210334976839797,
+            "name": "moderator-only",
+            "type": "text",
+            "category_id": null,
+            "position": 2,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502758996837404922,
+            "name": "💬╺╸chat-equipe",
+            "type": "text",
+            "category_id": null,
+            "position": 0,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758753160663091,
+            "name": "🎨╺╸designer",
+            "type": "text",
+            "category_id": 1502758635325886716,
+            "position": 14,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758955724574921,
+            "name": "💬╺╸chat-equipe",
+            "type": "text",
+            "category_id": 1502758670713229312,
+            "position": 55,
+            "overwrites": {}
+        },
+        {
+            "id": 1503587359319523398,
+            "name": "📂╺╸gamers",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 34,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758731761586357,
+            "name": "🏆╺╸sorteios",
+            "type": "text",
+            "category_id": 1502758627440857138,
+            "position": 6,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758800955015168,
+            "name": "🛸╺╸tools",
+            "type": "text",
+            "category_id": 1502758650211729549,
+            "position": 20,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578466405318736,
+            "name": "logs-de-banimentos",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 85,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1503578454040379502,
+            "name": "logs-de-mensagens",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 78,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502758729181827072,
+            "name": "🔧╺╸updates",
+            "type": "text",
+            "category_id": 1502758627440857138,
+            "position": 5,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758787298361595,
+            "name": "🛒╺╸suas-vendas",
+            "type": "text",
+            "category_id": 1502758646252310588,
+            "position": 65,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758739600736266,
+            "name": "📦╺╸pedir-drop",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 23,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758691043016836,
+            "name": "・.gg/57Mvazamentos",
+            "type": "voice",
+            "category_id": 1502758622118281317,
+            "position": 0,
+            "overwrites": {}
+        },
+        {
+            "id": 1502772345645830174,
+            "name": "🛡️╺╸upamentos",
+            "type": "text",
+            "category_id": 1502758670713229312,
+            "position": 57,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758966525038784,
+            "name": "📢╺╸anúncios",
+            "type": "text",
+            "category_id": 1502758672873423061,
+            "position": 59,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758903643902002,
+            "name": "🔍╺╸fontes",
+            "type": "text",
+            "category_id": 1502758660735242370,
+            "position": 50,
+            "overwrites": {}
+        },
+        {
+            "id": 1502767089189130381,
+            "name": "📮╺╸atendimento",
+            "type": "text",
+            "category_id": 1502758630267682918,
+            "position": 7,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758906252759150,
+            "name": "🍃╺╸texturas",
+            "type": "text",
+            "category_id": 1502758660735242370,
+            "position": 51,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758972543991828,
+            "name": "🌐╺╸hieraquia",
+            "type": "text",
+            "category_id": 1502758672873423061,
+            "position": 61,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758748148728038,
+            "name": "⚒️╺╸poster",
+            "type": "text",
+            "category_id": 1502758635325886716,
+            "position": 13,
+            "overwrites": {}
+        },
+        {
+            "id": 1503578464777801778,
+            "name": "logs-de-anti-falso",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 84,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1503578448428269588,
+            "name": "boas-vindas",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 74,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1503578450353721476,
+            "name": "logs-do-sistema",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 75,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1503578455995060434,
+            "name": "logs-de-trafego-em-call",
+            "type": "text",
+            "category_id": 1503578445743919205,
+            "position": 79,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502758769615180037,
+            "name": "📖╺╸falar-de-deus",
+            "type": "text",
+            "category_id": 1502758642821369896,
+            "position": 8,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758831636222095,
+            "name": "📁╺╸métodos",
+            "type": "text",
+            "category_id": 1502758655248961617,
+            "position": 26,
+            "overwrites": {}
+        },
+        {
+            "id": 1504210334976839794,
+            "name": "rules",
+            "type": "text",
+            "category_id": null,
+            "position": 1,
+            "overwrites": {
+                "1502758387925123202": {
+                    "allow": 0,
+                    "deny": 2048
+                }
+            }
+        },
+        {
+            "id": 1502758952872710355,
+            "name": "🧰╺╸models",
+            "type": "text",
+            "category_id": 1502758668226138334,
+            "position": 53,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758994266292365,
+            "name": "📢╺╸anúncios-staff",
+            "type": "text",
+            "category_id": 1502758678237806622,
+            "position": 72,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758968911466648,
+            "name": "🛡️╺╸upamentos",
+            "type": "text",
+            "category_id": 1502758672873423061,
+            "position": 60,
+            "overwrites": {}
+        },
+        {
+            "id": 1502758774627369051,
+            "name": "🤖╺╸cmmnds",
+            "type": "text",
+            "category_id": 1502758642821369896,
+            "position": 11,
+            "overwrites": {}
+        },
+        {
+            "id": 1505320284213870723,
+            "name": "🛸╺╸email-temp",
+            "type": "text",
+            "category_id": 1502758650211729549,
+            "position": 98,
+            "overwrites": {}
+        }
+    ],
+    "members": [
+        {
+            "id": 1502431723781357668,
+            "roles": [
+                1503550284784341135,
+                1502761444528095272
+            ]
+        },
+        {
+            "id": 297153970613387264,
+            "roles": [
+                1505000642572324927
+            ]
+        },
+        {
+            "id": 1247238314306572308,
+            "roles": [
+                1502761444528095272
+            ]
+        },
+        {
+            "id": 1432085153156563066,
+            "roles": []
+        },
+        {
+            "id": 1475985213698998383,
+            "roles": []
+        },
+        {
+            "id": 1502689858622329092,
+            "roles": [
+                1502763013038407835
+            ]
+        },
+        {
+            "id": 1504630163919470684,
+            "roles": [
+                1504850814844272713
+            ]
+        }
+    ],
+    "emojis": [
+        {
+            "id": 1504571541990670336,
+            "name": "57_1",
+            "animated": false,
+            "file": "emojis/4d68a8a0fa6a6987f77f974b1a75db3cda4f5c831ae79935c5aa170c58103058.png"
+        },
+        {
+            "id": 1504571684382970019,
+            "name": "57_2",
+            "animated": false,
+            "file": "emojis/72d3d598dca03188d056a2827cdcd7cb8a2ba952a461bdf90037892a313b79e3.png"
+        },
+        {
+            "id": 1504571751609401446,
+            "name": "57_3",
+            "animated": false,
+            "file": "emojis/1ecf2f46bcdc3600c3b4226da7ca251954906ca50cf4f8d236dba1c8955f0554.png"
+        },
+        {
+            "id": 1504571850871668876,
+            "name": "57_4",
+            "animated": false,
+            "file": "emojis/0a8591968a6950ff0858a7969c69831ea99c9d7f73a6c38ef38697bd98b2cb44.png"
+        },
+        {
+            "id": 1504572207198896378,
+            "name": "57_5",
+            "animated": false,
+            "file": "emojis/f98b2608bb0e09f2a0c4ae1e803783272acd12690e2a822d19d866681b4e4427.png"
+        },
+        {
+            "id": 1504626339330785351,
+            "name": "kakak",
+            "animated": false,
+            "file": "emojis/6f99c626d514f3ea1e9d9315a90f2d8db1883e0729dea238c53d8034d5d690d1.png"
+        },
+        {
+            "id": 1505000936899350669,
+            "name": "Suporte",
+            "animated": false,
+            "file": "emojis/25adbcae559b6cc1ba72fd7c249e759a694d599485a9a6d31e1e717953ada0fb.png"
+        },
+        {
+            "id": 1505304685261885460,
+            "name": "18",
+            "animated": false,
+            "file": "emojis/17863a7466a8d8b3ccf98c48d3779ddbaac812d500859f57d2015eef9f1879bc.png"
+        },
+        {
+            "id": 1505304715087315055,
+            "name": "18",
+            "animated": false,
+            "file": "emojis/4e47820f19bee55c9f921a6f1ac22f99f935acee8284f9b6e63f805a283e91a3.png"
+        }
+    ],
+    "stickers": [],
+    "messages": {}
+}

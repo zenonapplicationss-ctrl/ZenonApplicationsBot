@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+
+database/emojis/emojis_data.json
+functions/payments/sistema aprovação ia.txt

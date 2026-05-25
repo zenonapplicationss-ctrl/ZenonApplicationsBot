@@ -1,0 +1,14 @@
+{
+    "websocket_cloud": {
+        "server_url": "https://z3non-cl0udzzx.camposcloud.app",
+        "http_url": "https://z3non-cl0udzzx.camposcloud.app",
+        "reconnect_interval": 5,
+        "auto_start": true,
+        "jwt_secret": "Zen_secret_key_2026_secure_token_32bytes_minimum"
+    },
+    "websocket_manager": {
+        "server_url": "https://z3non-cl0udzzx.camposcloud.app",
+        "reconnect_interval": 5,
+        "auto_start": true
+    }
+}

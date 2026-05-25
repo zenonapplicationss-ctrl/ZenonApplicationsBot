@@ -1,0 +1,6 @@
+DISPLAY_NAME=ZenonK
+MAIN=main.py
+MEMORY=512
+VERSION=latest
+LANGUAGE=python
+APPID=d0f19f0a-42cb-4ef2-88fe-ce409752a6fb

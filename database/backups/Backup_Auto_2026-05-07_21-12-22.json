@@ -1,0 +1,1374 @@
+{
+    "guild": {
+        "id": 1491578407325143050,
+        "nome": "Zenon' Criação De Applications",
+        "icon_url": "https://cdn.discordapp.com/icons/1491578407325143050/1d6e64a7d050889379a55c626ea2a7bd.png?size=1024",
+        "banner_url": null
+    },
+    "roles": [
+        {
+            "id": 1491578407325143050,
+            "name": "@everyone",
+            "color": 0,
+            "position": 0
+        },
+        {
+            "id": 1501686891760582739,
+            "name": "Zenon '",
+            "color": 0,
+            "position": 1
+        },
+        {
+            "id": 1501640156673736776,
+            "name": "Cargo de Verificado",
+            "color": 8035535,
+            "position": 1
+        },
+        {
+            "id": 1500536886182023221,
+            "name": "Zenityin",
+            "color": 0,
+            "position": 2
+        },
+        {
+            "id": 1499953827971862620,
+            "name": "VIZIONARIOS APPEIS",
+            "color": 0,
+            "position": 3
+        },
+        {
+            "id": 1499839103389143092,
+            "name": "Bot testt",
+            "color": 0,
+            "position": 4
+        },
+        {
+            "id": 1498137917690744855,
+            "name": "Testando Apps",
+            "color": 0,
+            "position": 5
+        },
+        {
+            "id": 1498067857345482903,
+            "name": "Instagram",
+            "color": 0,
+            "position": 6
+        },
+        {
+            "id": 1497735459869167800,
+            "name": "App Tetsttt",
+            "color": 0,
+            "position": 7
+        },
+        {
+            "id": 1493729955102720003,
+            "name": "Rio Bot",
+            "color": 0,
+            "position": 8
+        },
+        {
+            "id": 1492321908291534999,
+            "name": "Cargo Auto Role",
+            "color": 10127817,
+            "position": 9
+        },
+        {
+            "id": 1492321899999395912,
+            "name": "Cargo de Verificado",
+            "color": 14252684,
+            "position": 10
+        },
+        {
+            "id": 1492321895939313774,
+            "name": "Cargo de Cliente",
+            "color": 7975834,
+            "position": 11
+        },
+        {
+            "id": 1492321895222218863,
+            "name": "Cargo de Suporte",
+            "color": 14252684,
+            "position": 12
+        },
+        {
+            "id": 1492321894290952333,
+            "name": "Cargo de Administrador",
+            "color": 7782339,
+            "position": 13
+        },
+        {
+            "id": 1491578407341916232,
+            "name": "┃Membro",
+            "color": 0,
+            "position": 14
+        },
+        {
+            "id": 1491578407325143052,
+            "name": "┃Verificado",
+            "color": 3066993,
+            "position": 15
+        },
+        {
+            "id": 1491578407325143055,
+            "name": "┃Maquinas",
+            "color": 16777215,
+            "position": 16
+        },
+        {
+            "id": 1491578407325143057,
+            "name": "┃Clientes",
+            "color": 0,
+            "position": 17
+        },
+        {
+            "id": 1491578407341916231,
+            "name": "┃Beta Tester",
+            "color": 0,
+            "position": 18
+        },
+        {
+            "id": 1491578407325143056,
+            "name": "┃Suportes",
+            "color": 0,
+            "position": 19
+        },
+        {
+            "id": 1491578407325143053,
+            "name": "┃Equipe Developer",
+            "color": 0,
+            "position": 20
+        },
+        {
+            "id": 1499919283872989187,
+            "name": "Zenon'Krl",
+            "color": 0,
+            "position": 21
+        },
+        {
+            "id": 1491578407325143054,
+            "name": "┃Fundador",
+            "color": 0,
+            "position": 22
+        },
+        {
+            "id": 1497333965919486114,
+            "name": "Cloud",
+            "color": 0,
+            "position": 23
+        },
+        {
+            "id": 1501027695499149495,
+            "name": "Hhhh",
+            "color": 0,
+            "position": 24
+        }
+    ],
+    "categories": [
+        {
+            "id": 1491578407341916235,
+            "name": "' Principal",
+            "position": 2,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                },
+                "1491578407341916232": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1491578407798968434,
+            "name": "' Zenon Apps",
+            "position": 7,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                },
+                "1491578407341916232": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1491578407798968438,
+            "name": "' Suporte ao Cliente",
+            "position": 11,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 274877907969,
+                    "deny": 103884523536
+                },
+                "1491578407341916232": {
+                    "allow": 274877907969,
+                    "deny": 103884523536
+                }
+            }
+        },
+        {
+            "id": 1491578407798968440,
+            "name": "' Comunidade",
+            "position": 13,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 3073,
+                    "deny": 1126830304264208
+                },
+                "1491578407341916232": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1491578408084443166,
+            "name": "' Clientes",
+            "position": 15,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "1491578407325143057": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1491578408084443170,
+            "name": "' Area Equipe",
+            "position": 19,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "1491578407325143056": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1492913932451578026,
+            "name": "Logs",
+            "position": 20,
+            "overwrites": {}
+        },
+        {
+            "id": 1497777732887511213,
+            "name": "Logs Bot Ryzen Systens",
+            "position": 21,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        }
+    ],
+    "channels": [
+        {
+            "id": 1497777733940281426,
+            "name": "⚙️・logs-pedidos",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 48,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1491578408084443174,
+            "name": "👻╺╸metas",
+            "type": "text",
+            "category_id": 1491578408084443170,
+            "position": 16,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957124096,
+                    "deny": 1024
+                },
+                "1491578407325143056": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1492913970640584926,
+            "name": "logs-de-cargos-editados",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 41,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913933319798966,
+            "name": "evento-de-compras",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 22,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1491578407798968432,
+            "name": "📚╺╸atualizações",
+            "type": "text",
+            "category_id": 1491578407341916235,
+            "position": 2,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957125121,
+                    "deny": 805306384
+                },
+                "1491578407341916232": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1492913934779289620,
+            "name": "boas-vindas",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 23,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913955432304650,
+            "name": "logs-de-banimentos",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 34,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1491578407341916236,
+            "name": "📢╺╸anúncios",
+            "type": "text",
+            "category_id": 1491578407341916235,
+            "position": 0,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957125121,
+                    "deny": 805306384
+                },
+                "1491578407341916232": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1492913946540249200,
+            "name": "logs-de-pedidos",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 29,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913972050001970,
+            "name": "logs-de-canais-criados",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 42,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1491578407341916234,
+            "name": "Aplicações: 0",
+            "type": "voice",
+            "category_id": null,
+            "position": 1,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1049600
+                }
+            }
+        },
+        {
+            "id": 1492913975334146189,
+            "name": "logs-de-canais-editados",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 44,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913979230785557,
+            "name": "logs-de-permissoes-removidas",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 46,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1497777756623208559,
+            "name": "⚙️・logs-comandos",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 61,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1497777738646425780,
+            "name": "⚙️・logs-mensagens",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 53,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1497777734804574389,
+            "name": "⚙️・evento-compras",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 49,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1491578407798968435,
+            "name": "🤖╺╸planos",
+            "type": "text",
+            "category_id": 1491578407798968434,
+            "position": 4,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957125121,
+                    "deny": 805306384
+                },
+                "1491578407341916232": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1492913973765341216,
+            "name": "logs-de-canais-excluidos",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 43,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913949203632139,
+            "name": "logs-de-tickets",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 31,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1491578408084443167,
+            "name": "📢╺╸anúncios",
+            "type": "text",
+            "category_id": 1491578408084443166,
+            "position": 10,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957124096,
+                    "deny": 1024
+                },
+                "1491578407325143057": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1497777747366514688,
+            "name": "⚙️・auditoria",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 59,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913936427651072,
+            "name": "logs-do-sistema",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 24,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913961035890688,
+            "name": "logs-de-castigos",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 36,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1497777739342676160,
+            "name": "⚙️・logs-tráfego",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 54,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1491578407798968433,
+            "name": "📱╺╸social",
+            "type": "text",
+            "category_id": 1491578407341916235,
+            "position": 3,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957125121,
+                    "deny": 805306384
+                },
+                "1491578407341916232": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1491578408084443168,
+            "name": "📡╺╸updates",
+            "type": "text",
+            "category_id": 1491578408084443166,
+            "position": 11,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957124096,
+                    "deny": 1024
+                },
+                "1491578407325143057": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1491578408084443169,
+            "name": "🤖╺╸suporte-ia",
+            "type": "text",
+            "category_id": 1491578408084443166,
+            "position": 12,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957124096,
+                    "deny": 1024
+                },
+                "1491578407325143057": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1492913938189521068,
+            "name": "logs-de-entradas",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 25,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1491578408394555453,
+            "name": "🎈╺╸ausência",
+            "type": "text",
+            "category_id": 1491578408084443170,
+            "position": 19,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957124096,
+                    "deny": 1024
+                },
+                "1491578407325143056": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1491578407341916237,
+            "name": "📑╺╸termos",
+            "type": "text",
+            "category_id": 1491578407341916235,
+            "position": 1,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957125121,
+                    "deny": 805306384
+                },
+                "1491578407341916232": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1492913962822533270,
+            "name": "logs-de-cargos-adicionados",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 37,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1491578408084443173,
+            "name": "🎈╺╸equipe",
+            "type": "text",
+            "category_id": 1491578408084443170,
+            "position": 15,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957124096,
+                    "deny": 1024
+                },
+                "1491578407325143056": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1492913967671279777,
+            "name": "logs-de-cargos-criados",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 39,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1491578408084443175,
+            "name": "🎈╺╸chat-equipe",
+            "type": "text",
+            "category_id": 1491578408084443170,
+            "position": 17,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957124096,
+                    "deny": 1024
+                },
+                "1491578407325143056": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1491578408084443171,
+            "name": "📢╺╸aviso",
+            "type": "text",
+            "category_id": 1491578408084443170,
+            "position": 13,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957124096,
+                    "deny": 1024
+                },
+                "1491578407325143056": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1497777744279502991,
+            "name": "⚙️・logs-notificaçoes",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 57,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913948406583346,
+            "name": "feedback",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 30,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913969172840587,
+            "name": "logs-de-cargos-excluidos",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 40,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913944107417650,
+            "name": "logs-de-trafego-em-call",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 28,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913951380607058,
+            "name": "logs-de-comandos",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 32,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1497777743184793752,
+            "name": "⚙️・logs-ticket",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 56,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1491578407798968437,
+            "name": "❓╺╸faq",
+            "type": "text",
+            "category_id": 1491578407798968434,
+            "position": 6,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957125121,
+                    "deny": 805306384
+                },
+                "1491578407341916232": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1497777746258956419,
+            "name": "⚙️・logs-boasvindas",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 58,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913941679046779,
+            "name": "logs-de-mensagens",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 27,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1496977904826060900,
+            "name": "kaka-tavv4r3ss",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 47,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "1432085153156563066": {
+                    "allow": 3072,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1497777755222184037,
+            "name": "⚙️・logs-ban",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 60,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913966027112468,
+            "name": "logs-de-cargos-removidos",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 38,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1497777737035677737,
+            "name": "⚙️・logs-entradas",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 51,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1497777735752355960,
+            "name": "⚙️・logs-sistema",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 50,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1497777737883058277,
+            "name": "⚙️・logs-saídas",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 52,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913956828741864,
+            "name": "logs-de-expulsoes",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 35,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913939808522280,
+            "name": "logs-de-saidas",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 26,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1491578407798968436,
+            "name": "⭐╺╸avaliações",
+            "type": "text",
+            "category_id": 1491578407798968434,
+            "position": 5,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957125121,
+                    "deny": 805306384
+                },
+                "1491578407341916232": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1498429494992699392,
+            "name": "💭╺╸chat",
+            "type": "text",
+            "category_id": 1491578407798968440,
+            "position": 8,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957125121,
+                    "deny": 1126452347142160
+                },
+                "1491578407341916232": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1491578407798968439,
+            "name": "📩╺╸suporte",
+            "type": "text",
+            "category_id": 1491578407798968438,
+            "position": 7,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957125121,
+                    "deny": 805306384
+                },
+                "1491578407341916232": {
+                    "allow": 274877907969,
+                    "deny": 103884523536
+                }
+            }
+        },
+        {
+            "id": 1491578408084443172,
+            "name": "🔔╺╸gerenciar",
+            "type": "text",
+            "category_id": 1491578408084443170,
+            "position": 14,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957124096,
+                    "deny": 1024
+                },
+                "1491578407325143056": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1491578408394555452,
+            "name": "🪼╺╸bugs",
+            "type": "text",
+            "category_id": 1491578408084443170,
+            "position": 18,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 377957124096,
+                    "deny": 1024
+                },
+                "1491578407325143056": {
+                    "allow": 1025,
+                    "deny": 378762430480
+                }
+            }
+        },
+        {
+            "id": 1492913954031407154,
+            "name": "logs-de-anti-falso",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 33,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1492913976995221798,
+            "name": "logs-de-permissoes-adicionadas",
+            "type": "text",
+            "category_id": 1492913932451578026,
+            "position": 45,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1497777741389496560,
+            "name": "⚙️・feedback",
+            "type": "text",
+            "category_id": 1497777732887511213,
+            "position": 55,
+            "overwrites": {
+                "1491578407325143050": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        }
+    ],
+    "members": [
+        {
+            "id": 1501027303105236992,
+            "roles": [
+                1491578407325143054,
+                1501027695499149495
+            ]
+        },
+        {
+            "id": 729773856453296170,
+            "roles": []
+        },
+        {
+            "id": 967180406283718656,
+            "roles": [
+                1493729955102720003
+            ]
+        },
+        {
+            "id": 1247238314306572308,
+            "roles": [
+                1491578407325143054
+            ]
+        },
+        {
+            "id": 1399821151311630449,
+            "roles": [
+                1491578407325143054
+            ]
+        },
+        {
+            "id": 1432084750235078686,
+            "roles": [
+                1491578407325143054
+            ]
+        },
+        {
+            "id": 1432085153156563066,
+            "roles": [
+                1492321895939313774,
+                1491578407325143054
+            ]
+        },
+        {
+            "id": 1440506240408096940,
+            "roles": []
+        },
+        {
+            "id": 1475985213698998383,
+            "roles": [
+                1492321908291534999
+            ]
+        },
+        {
+            "id": 1481255519586091133,
+            "roles": [
+                1492321908291534999,
+                1492321894290952333
+            ]
+        },
+        {
+            "id": 1497288203248341013,
+            "roles": [
+                1491578407325143054,
+                1497333965919486114
+            ]
+        },
+        {
+            "id": 1497735288993222799,
+            "roles": [
+                1497735459869167800,
+                1491578407325143055,
+                1491578407325143054
+            ]
+        },
+        {
+            "id": 1498067689128726668,
+            "roles": [
+                1498067857345482903
+            ]
+        },
+        {
+            "id": 1498137806114131989,
+            "roles": [
+                1498137917690744855
+            ]
+        },
+        {
+            "id": 1499838380954095826,
+            "roles": [
+                1499839103389143092
+            ]
+        },
+        {
+            "id": 1499918732410228807,
+            "roles": [
+                1499919283872989187,
+                1491578407325143054
+            ]
+        },
+        {
+            "id": 1499952746713976993,
+            "roles": [
+                1499953827971862620
+            ]
+        },
+        {
+            "id": 1500531144872169734,
+            "roles": [
+                1500536886182023221
+            ]
+        },
+        {
+            "id": 1501686171326218454,
+            "roles": [
+                1501686891760582739
+            ]
+        }
+    ],
+    "emojis": [
+        {
+            "id": 1491864742564859995,
+            "name": "fix1",
+            "animated": false,
+            "file": "emojis/49bf94b16b04860380a61b1f9c175031234703ce0b70cf44864f27c2570f14f1.png"
+        },
+        {
+            "id": 1491864768808751214,
+            "name": "fix2",
+            "animated": false,
+            "file": "emojis/ea84d801c4c58929bc12930b11df9cb25ad89c7c23caed459062324adfc44ca1.png"
+        },
+        {
+            "id": 1493719239385813032,
+            "name": "emoji_3",
+            "animated": false,
+            "file": "emojis/0045bf456a819f6c49d7bddf64e0e0820f348ca85996fd6d57ebe344548f2860.png"
+        },
+        {
+            "id": 1493719270683840583,
+            "name": "emoji_4",
+            "animated": false,
+            "file": "emojis/4d5bcd3215fd748ab3c5af84edb87723b0043b2acee403406f7f253876b68367.png"
+        },
+        {
+            "id": 1493719302107562116,
+            "name": "emoji_4",
+            "animated": false,
+            "file": "emojis/2c0011bbadb52bd76893303068266edf187c8b1315246b2c2abb3c44b5af873a.png"
+        },
+        {
+            "id": 1493719333258526871,
+            "name": "emoji_5",
+            "animated": false,
+            "file": "emojis/75a762ee57b70dc3275ff6d7944db7743c82f66b2937e68c5c2302d0c1421912.png"
+        },
+        {
+            "id": 1493719394184990813,
+            "name": "emoji_7",
+            "animated": false,
+            "file": "emojis/3b26f91e86f5bcf6dcd728dd4d2799701bf29c52a402d66edee650357bf842f0.png"
+        },
+        {
+            "id": 1493730644398706718,
+            "name": "emojitest",
+            "animated": false,
+            "file": "emojis/a0f09001612fe4298d863b7bae82d5a9b0e75c769f6a878b0138440bbc99c8a7.png"
+        },
+        {
+            "id": 1497592456412397699,
+            "name": "emoji_9",
+            "animated": false,
+            "file": "emojis/09254813c2c6988335fc593a081a82c07738e2596befaa18a0bf9aa6afc56d34.png"
+        },
+        {
+            "id": 1500894830220279818,
+            "name": "emoji_10",
+            "animated": false,
+            "file": "emojis/a2c34e7582276b9188b35b80c9aa8ecff41f3c7f7d71f6e14b0d8b406386a1b0.png"
+        },
+        {
+            "id": 1500894852798484606,
+            "name": "emoji_10",
+            "animated": false,
+            "file": "emojis/4f823087ada3dbaf1a2df625c31b7b38c660b131f4763ae19c64e73cd0543761.png"
+        },
+        {
+            "id": 1500894887594168514,
+            "name": "emoji_11",
+            "animated": false,
+            "file": "emojis/91a8aa89b01e2c4b0a89424bb518b31a4ad50d2d2c1d3d6393ab5b6b94a454e5.png"
+        },
+        {
+            "id": 1500894909727637625,
+            "name": "emoji_13",
+            "animated": false,
+            "file": "emojis/fefd874258758bd9403212c55993a39af4bd1de4f0d3ba75ecc4a0083500f0a8.png"
+        },
+        {
+            "id": 1500917121105002568,
+            "name": "emoji_14",
+            "animated": false,
+            "file": "emojis/eed127c7ec0d59ac48f35841bbea01ff8c6b80a4742ece5049387e25c1070d8c.png"
+        },
+        {
+            "id": 1500973865600417812,
+            "name": "zenonkk",
+            "animated": false,
+            "file": "emojis/0efa3ae7096ccff06ebf4fa575a31bcb49b766ac41eabf3237d8f85ba07c6fa6.png"
+        },
+        {
+            "id": 1500974421869990179,
+            "name": "rlkkkk",
+            "animated": false,
+            "file": "emojis/717a341e9ca959660b6cbf00feb6e604be388378a55bfa286e283b21d59a4ca4.png"
+        },
+        {
+            "id": 1500976113181003906,
+            "name": "ksjaj",
+            "animated": false,
+            "file": "emojis/8da185475583b3302421664849e0bbd1da8a2a18b73a7db26f94ceb492c384c2.png"
+        },
+        {
+            "id": 1500980912157102100,
+            "name": "dznn",
+            "animated": false,
+            "file": "emojis/e6a70a649e7c284e0bc756fcfb5efd67d64e6ffcaa88f636de43b11fd0ea1e7b.png"
+        },
+        {
+            "id": 1501369675718856754,
+            "name": "zenon",
+            "animated": false,
+            "file": "emojis/9705a227d6fa68c767262099e1690920e29fc9ff775d02efa49695eb4cf5f636.png"
+        }
+    ],
+    "stickers": [],
+    "messages": {}
+}
